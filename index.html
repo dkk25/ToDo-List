@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Δουλειές Ημέρας 📝</h1>
+        
+        <div class="input-area">
+            <input type="text" id="taskInput" placeholder="Τι πρέπει να κάνεις σήμερα;">
+            <button id="addBtn">Προσθήκη</button>
+        </div>
+
+        <ul id="taskList">
+            </ul>
+
+        <div id="successArea" class="hidden">
+            <h3 class="success-msg">Οι δουλειές ημέρας ολοκληρώθηκαν!! 🎉</h3>
+            <button id="nextDayBtn">Επόμενη μέρα</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
